@@ -27,7 +27,20 @@ if vim.g.neovide then
 end
 
 vim.schedule(function()
-	vim.opt.clipboard = "unnamedplus"
+	-- Headless/SSH sessions have no Wayland/X11 clipboard tool, so
+	-- fall back to OSC 52 (clipboard through the terminal) there;
+	-- on very old Neovim without OSC 52, leave the clipboard alone
+	-- rather than erroring on every yank.
+	local has_tool = vim.fn.executable("wl-copy") == 1
+		or vim.fn.executable("xclip") == 1
+		or vim.fn.executable("xsel") == 1
+		or vim.fn.executable("pbcopy") == 1
+	if has_tool then
+		vim.opt.clipboard = "unnamedplus"
+	elseif vim.fn.has("nvim-0.10") == 1 then
+		vim.g.clipboard = "osc52"
+		vim.opt.clipboard = "unnamedplus"
+	end
 end)
 
 vim.opt.breakindent = true
