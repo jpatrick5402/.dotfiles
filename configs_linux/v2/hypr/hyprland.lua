@@ -40,6 +40,14 @@ hl.monitor({
 	scale = "1",
 	transform = 3,
 })
+-- Fallback for any output without its own rule (e.g. DP-3): give it
+-- its preferred mode instead of the 640x480 fallback.
+hl.monitor({
+	output = "",
+	mode = "preferred",
+	position = "auto",
+	scale = "1",
+})
 
 ---------------------
 ---- MY PROGRAMS ----
