@@ -106,8 +106,9 @@
         "format-icons": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"]
     },
     "clock": {
-        "format": "󰃰 {:%a %b %d %H:%M}",
-        "tooltip-format": "{:%Y %B %d %H:%M}"
+        "interval": 1,
+        "format": "󰃰 {:%a %b %d %H:%M:%S}",
+        "tooltip-format": "{:%Y %B %d %H:%M:%S}"
     },
     "custom/notifications": {
         "format": " ",
