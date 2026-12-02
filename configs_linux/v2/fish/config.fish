@@ -18,7 +18,11 @@ function fish_prompt --description 'Muted, minimal prompt'
     set -l c_ok      (set_color 6fa171)      # desaturated green
     set -l c_err     (set_color c26c6c)      # soft red
     set -l c_symbol  (set_color 888888)      # grey
+    set -l c_time    (set_color 6b7089)      # muted blue-grey
     set -l c_normal  (set_color normal)
+
+    # Timestamp
+    printf '%s%s%s ' $c_time (date "+%H:%M:%S") $c_normal
 
     # User@host
     printf '%s%s%s@%s%s ' $c_user $USER $c_normal $c_host (hostname | cut -d. -f1) $c_normal
