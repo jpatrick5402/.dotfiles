@@ -393,6 +393,9 @@ hl.bind(mainMod .. " + R", hl.dsp.exec_cmd('pkill wofi; wofi --show drun -p "App
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 
+-- Swap active workspaces between main (DP-2, workspace 1) and DP-1 (workspace 3)
+hl.bind(mainMod .. " + SHIFT + Tab", hl.dsp.workspace.swap_monitors({ monitor1 = "DP-2", monitor2 = "DP-1" }))
+
 hl.bind("ALT + Tab", function()
 	hl.dispatch(hl.dsp.window.cycle_next())
 	hl.dispatch(hl.dsp.window.bring_to_top())
