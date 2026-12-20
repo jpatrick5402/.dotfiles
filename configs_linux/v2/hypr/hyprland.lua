@@ -250,6 +250,14 @@ hl.config({
 	},
 })
 
+-- Disable auto-HDR: fullscreen SDR video (Chromium/Disney+) was flipping
+-- DP-1 into HDR mode and de-saturating colors.
+hl.config({
+	render = {
+		cm_auto_hdr = 0,
+	},
+})
+
 ----------------
 ----  MISC  ----
 ----------------
