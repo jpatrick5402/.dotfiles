@@ -103,7 +103,7 @@ hl.env("XDG_SESSION_TYPE", "wayland")
 hl.env("XDG_SESSION_DESKTOP", "Hyprland")
 hl.env("CHROME_EXECUTABLE", "/bin/chromium")
 hl.env("MOZ_DISABLE_HW_COMPOSITING", "1")
-hl.env("MOZ_ENABLE_WAYLAND", "0")
+hl.env("MOZ_ENABLE_WAYLAND", "1") -- Zen/Firefox: force Wayland, X11 :0 fails
 hl.env("LIBVA_DRIVER_NAME", "nvidia")
 hl.env("XDG_SESSION_TYPE", "wayland")
 hl.env("GBM_BACKEND", "nvidia-drm")
