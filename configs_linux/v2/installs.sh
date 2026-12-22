@@ -26,6 +26,7 @@ mkdir -p ~/.config/qt6ct/colors/
 mkdir -p ~/.config/qt6ct/qss/
 mkdir -p ~/.config/btop/themes/
 mkdir -p ~/.local/share/color-schemes/
+mkdir -p ~/.local/share/applications/
 
 ln -sf ~/.dotfiles/nvim/ ~/.config/nvim/
 ln -sf ~/.dotfiles/configs_linux/v2/kitty/kitty.conf ~/.config/kitty/kitty.conf
@@ -56,6 +57,7 @@ grep -q '^icon_theme' ~/.config/qt6ct/qt6ct.conf 2>/dev/null && sed -i 's|^icon_
 grep -q '^stylesheets' ~/.config/qt6ct/qt6ct.conf 2>/dev/null && sed -i "s|^stylesheets=.*|stylesheets=$HOME/.config/qt6ct/qss/patrick-forge.qss|" ~/.config/qt6ct/qt6ct.conf
 ln -sf ~/.dotfiles/configs_linux/v2/kde/PatrickForge.colors ~/.local/share/color-schemes/PatrickForge.colors
 kwriteconfig6 --file kdeglobals --group General --key ColorScheme PatrickForge
+ln -sf ~/.dotfiles/configs_linux/v2/applications/btop.desktop ~/.local/share/applications/btop.desktop
 # SDDM theme (needs sudo, run manually):
 # sudo sh ~/.dotfiles/configs_linux/v2/sddm/install.sh
 
