@@ -7,18 +7,18 @@ set fish_greeting
 alias zel zellij
 alias rm trash-put
 
-function fish_prompt --description 'Muted, minimal prompt'
+function fish_prompt --description 'Patrick Forge prompt'
     set -l last_status $status
 
-    # Colors (muted: greys, blues, red, gold)
-    set -l c_user    (set_color 8a8c94)      # grey
-    set -l c_host    (set_color 6b7089)      # muted blue-grey
-    set -l c_cwd     (set_color 7fa2c7)      # soft blue
-    set -l c_git     (set_color c9a86a)      # muted gold
-    set -l c_ok      (set_color 6fa171)      # desaturated green
-    set -l c_err     (set_color c26c6c)      # soft red
-    set -l c_symbol  (set_color 888888)      # grey
-    set -l c_time    (set_color 6b7089)      # muted blue-grey
+    # Colors (Patrick Forge: ink, cream, acid, coral)
+    set -l c_user    (set_color f4f0e8)      # cream
+    set -l c_host    (set_color 8a9a92)      # muted sage
+    set -l c_cwd     (set_color d9f95b)      # acid
+    set -l c_git     (set_color ff765f)      # coral
+    set -l c_ok      (set_color d9f95b)      # acid
+    set -l c_err     (set_color ff765f)      # coral
+    set -l c_symbol  (set_color d9f95b)      # acid
+    set -l c_time    (set_color 8a9a92)      # muted sage
     set -l c_normal  (set_color normal)
 
     # Timestamp
@@ -30,7 +30,7 @@ function fish_prompt --description 'Muted, minimal prompt'
     # Directory
     printf '%s%s%s ' $c_cwd (prompt_pwd) $c_normal
 
-    # Git branch/status (muted gold)
+    # Git branch/status (coral)
     if git -C . rev-parse HEAD >/dev/null 2>&1
         set -l git_status (__fish_git_prompt '%s')
         printf '%s%s%s ' $c_git $git_status $c_normal
