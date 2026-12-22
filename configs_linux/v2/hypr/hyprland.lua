@@ -401,8 +401,19 @@ hl.bind(mainMod .. " + R", hl.dsp.exec_cmd('pkill wofi; wofi --show drun -p "App
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 
--- Swap active workspaces between main (DP-2, workspace 1) and DP-1 (workspace 2)
-hl.bind(mainMod .. " + SHIFT + Tab", hl.dsp.workspace.swap_monitors({ monitor1 = "DP-2", monitor2 = "DP-1" }))
+-- Swap windows between main (DP-2, workspace 1) and DP-1 (workspace 2).
+-- Workspaces stay pinned to their monitors; only the windows trade places,
+-- so waybar indicators/titles stay correct.
+hl.bind(mainMod .. " + SHIFT + Tab", function()
+	local ws1 = hl.get_workspace_windows(1)
+	local ws2 = hl.get_workspace_windows(2)
+	for _, w in ipairs(ws1) do
+		hl.dispatch(hl.dsp.window.move({ window = w, workspace = 2, follow = false }))
+	end
+	for _, w in ipairs(ws2) do
+		hl.dispatch(hl.dsp.window.move({ window = w, workspace = 1, follow = false }))
+	end
+end)
 
 hl.bind("ALT + Tab", function()
 	hl.dispatch(hl.dsp.window.cycle_next())
