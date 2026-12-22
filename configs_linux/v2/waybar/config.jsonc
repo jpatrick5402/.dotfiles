@@ -33,7 +33,15 @@
 
     // Module definitions
     "hyprland/workspaces": {
-        "format": "{name}",
+        "format": "{icon}",
+        "format-icons": {
+            "1": "1",
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "special:magic": "\u2726"
+        },
+        "show-special": true,
         "on-click": "activate",
         "persistent-workspaces": {
             "DP-2": [1],
