@@ -13,6 +13,8 @@ else
 	rm -rf ~/yay/
 fi
 
+yay -S --needed bibata-cursor-theme-bin
+
 mkdir -p ~/.config/kitty/
 mkdir -p ~/.config/waybar/
 mkdir -p ~/.config/mako/
