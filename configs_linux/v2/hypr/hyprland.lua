@@ -480,13 +480,3 @@ hl.workspace_rule({
 	default = true,
 	persistent = true,
 })
-hl.workspace_rule({
-	workspace = "5",
-	monitor = "HDMI-A-1",
-	persistent = true,
-})
-hl.workspace_rule({
-	workspace = "6",
-	monitor = "HDMI-A-2",
-	persistent = true,
-})
