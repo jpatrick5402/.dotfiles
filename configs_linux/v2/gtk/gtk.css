@@ -61,3 +61,56 @@ scrollbar slider {
 scrollbar slider:hover {
     background-color: #d9f95b;
 }
+
+/* File chooser / headerbar buttons: Adwaita defaults render white here */
+headerbar button,
+.titlebar button,
+.path-bar button,
+toolbar button {
+    background-color: #22302b;
+    background-image: none;
+    color: #f4f0e8;
+    border: 1px solid #2a3a34;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+headerbar button:hover,
+.titlebar button:hover,
+.path-bar button:hover {
+    background-color: #2a3a34;
+    border-color: #d9f95b;
+}
+
+headerbar button:checked,
+.path-bar button:checked,
+.path-bar button:active {
+    background-color: #d9f95b;
+    color: #18231f;
+}
+
+button.suggested-action {
+    background-color: #d9f95b;
+    background-image: none;
+    color: #18231f;
+    border-color: #d9f95b;
+    font-weight: bold;
+}
+
+button.suggested-action:hover {
+    background-color: #ff765f;
+    border-color: #ff765f;
+    color: #18231f;
+}
+
+button.destructive-action {
+    background-color: #ff765f;
+    background-image: none;
+    color: #18231f;
+    border-color: #ff765f;
+}
+
+button:disabled {
+    background-color: #1e2d27;
+    color: #8a9a92;
+}
