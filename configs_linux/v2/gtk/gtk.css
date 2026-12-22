@@ -114,3 +114,63 @@ button:disabled {
     background-color: #1e2d27;
     color: #8a9a92;
 }
+
+/* Headerbar hover/backdrop and remaining chooser widgets */
+headerbar,
+.titlebar,
+headerbar:hover,
+.titlebar:hover,
+headerbar:backdrop,
+.titlebar:backdrop {
+    background-color: #18231f;
+    background-image: none;
+    color: #f4f0e8;
+}
+
+combobox button,
+combobox entry,
+.combo button,
+dropdown button,
+dropdown popover button {
+    background-color: #22302b;
+    background-image: none;
+    color: #f4f0e8;
+    border: 1px solid #2a3a34;
+    box-shadow: none;
+}
+
+combobox button:hover,
+dropdown button:hover {
+    background-color: #2a3a34;
+    border-color: #d9f95b;
+}
+
+check,
+radio {
+    background-color: #22302b;
+    background-image: none;
+    color: #18231f;
+    border: 1px solid #8a9a92;
+}
+
+check:checked,
+radio:checked {
+    background-color: #d9f95b;
+    border-color: #d9f95b;
+    color: #18231f;
+}
+
+popover,
+popover.background,
+menu,
+.menu {
+    background-color: #18231f;
+    color: #f4f0e8;
+    border: 1px solid #2a3a34;
+}
+
+popover button:hover,
+menuitem:hover {
+    background-color: #2a3a34;
+    color: #f4f0e8;
+}
