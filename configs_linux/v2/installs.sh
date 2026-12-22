@@ -1,4 +1,4 @@
-sudo pacman -S mako qt5-wayland qt6-wayland waybar hyprpaper wl-clipboard wl-clip-persist imagemagick hyprlock hypridle btop fish wf-recorder ttf-firacode-nerd firefox neovim eza
+sudo pacman -S mako qt5-wayland qt6-wayland waybar hyprpaper wl-clipboard wl-clip-persist imagemagick hyprlock hypridle btop fish wf-recorder ttf-firacode-nerd ttf-jetbrains-mono-nerd qt6ct firefox neovim eza
 
 # Make sure if using Nvidia GPU, you install the below package (https://wiki.archlinux.org/title/NVIDIA)
 # sudo pacman -S nvidia
@@ -13,13 +13,17 @@ else
 	rm -rf ~/yay/
 fi
 
-mkdir ~/.config/kitty/
-mkdir ~/.config/waybar/
-mkdir ~/.config/mako/
-mkdir ~/.config/wofi/
-mkdir ~/.config/hypr/
-mkdir ~/.config/fish/
-mkdir ~/.config/eza/
+mkdir -p ~/.config/kitty/
+mkdir -p ~/.config/waybar/
+mkdir -p ~/.config/mako/
+mkdir -p ~/.config/wofi/
+mkdir -p ~/.config/hypr/
+mkdir -p ~/.config/fish/
+mkdir -p ~/.config/eza/
+mkdir -p ~/.config/gtk-3.0/
+mkdir -p ~/.config/gtk-4.0/
+mkdir -p ~/.config/qt6ct/colors/
+mkdir -p ~/.config/btop/themes/
 
 ln -sf ~/.dotfiles/nvim/ ~/.config/nvim/
 ln -sf ~/.dotfiles/configs_linux/v2/kitty/kitty.conf ~/.config/kitty/kitty.conf
@@ -28,13 +32,25 @@ ln -sf ~/.dotfiles/configs_linux/v2/waybar/style.css ~/.config/waybar/style.css
 ln -sf ~/.dotfiles/configs_linux/v2/mako/config ~/.config/mako/config
 ln -sf ~/.dotfiles/configs_linux/v2/wofi/config ~/.config/wofi/config
 ln -sf ~/.dotfiles/configs_linux/v2/wofi/style.css ~/.config/wofi/style.css
-ln -sf ~/.dotfiles/configs_linux/v2/hypr/hyprland.conf ~/.config/hypr/hyprland.conf
+ln -sf ~/.dotfiles/configs_linux/v2/hypr/hyprland.lua ~/.config/hypr/hyprland.lua
 ln -sf ~/.dotfiles/configs_linux/v2/hypr/hypridle.conf ~/.config/hypr/hypridle.conf
 ln -sf ~/.dotfiles/configs_linux/v2/hypr/hyprpaper.conf ~/.config/hypr/hyprpaper.conf
 ln -sf ~/.dotfiles/configs_linux/v2/hypr/hyprlock.conf ~/.config/hypr/hyprlock.conf
 ln -sf ~/.dotfiles/configs_linux/v2/fish/config.fish ~/.config/fish/config.fish
 ln -sf ~/.dotfiles/configs_linux/v2/eza/theme.yml ~/.config/eza/theme.yml
 ln -sf ~/.dotfiles/configs_linux/v2/swappy/ ~/.config/
+ln -sf ~/.dotfiles/configs_linux/v2/gtk/gtk.css ~/.config/gtk-3.0/gtk.css
+ln -sf ~/.dotfiles/configs_linux/v2/gtk/gtk.css ~/.config/gtk-4.0/gtk.css
+ln -sf ~/.dotfiles/configs_linux/v2/gtk/settings.ini ~/.config/gtk-3.0/settings.ini
+ln -sf ~/.dotfiles/configs_linux/v2/gtk/settings.ini ~/.config/gtk-4.0/settings.ini
+ln -sf ~/.dotfiles/configs_linux/v2/qt6ct/patrick-forge.conf ~/.config/qt6ct/colors/patrick-forge.conf
+ln -sf ~/.dotfiles/configs_linux/v2/btop/patrick-forge.theme ~/.config/btop/themes/patrick-forge.theme
+# btop theme selection (btop.conf itself is machine-local)
+grep -q '^color_theme' ~/.config/btop/btop.conf 2>/dev/null && sed -i 's|^color_theme = .*|color_theme = "patrick-forge"|' ~/.config/btop/btop.conf
+# qt6ct color scheme selection (qt6ct.conf itself is machine-local)
+grep -q '^color_scheme_path' ~/.config/qt6ct/qt6ct.conf 2>/dev/null && sed -i "s|^color_scheme_path=.*|color_scheme_path=$HOME/.config/qt6ct/colors/patrick-forge.conf|" ~/.config/qt6ct/qt6ct.conf
+# SDDM theme (needs sudo, run manually):
+# sudo sh ~/.dotfiles/configs_linux/v2/sddm/install.sh
 
 chsh -s /usr/bin/fish
 #
