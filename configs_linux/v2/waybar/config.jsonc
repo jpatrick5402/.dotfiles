@@ -56,11 +56,11 @@
 
     "cpu": {
         "format": " {usage}%",
-        "on-click": "hyprctl -q dispatch exec kitty btop",
+        "on-click": "kitty btop",
     },
     "memory": {
         "format": "󰍛 {}%",
-        "on-click": "hyprctl -q dispatch exec kitty btop",
+        "on-click": "kitty btop",
     },
     "disk": {
         "format": "󰋊 {percentage_used}%",
