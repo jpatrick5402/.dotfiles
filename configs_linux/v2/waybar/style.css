@@ -42,8 +42,9 @@ window#waybar {
 #custom-launcher {
     color: #18231f;
     background-color: #d9f95b;
-    font-size: 16px;
-    padding: 2px 14px;
+    font-size: 14px;
+    margin: 4px 2px;
+    padding: 0 14px;
 }
 
 #custom-launcher:hover {
