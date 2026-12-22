@@ -18,6 +18,16 @@ QToolBar, QMenuBar {
     color: #f4f0e8;
     border: none;
 }
+QToolButton {
+    color: #f4f0e8;
+    background-color: transparent;
+    border: none;
+    padding: 4px 8px;
+}
+QToolButton:hover {
+    background-color: #22302b;
+    color: #d9f95b;
+}
 QMenu {
     background-color: #18231f;
     color: #f4f0e8;
