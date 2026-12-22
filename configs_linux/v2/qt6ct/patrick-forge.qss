@@ -1,0 +1,29 @@
+/* Patrick Forge Qt overrides */
+QTabBar::tab {
+    background-color: #1e2d27;
+    color: #f4f0e8;
+    padding: 6px 12px;
+    border: 1px solid #2a3a34;
+    border-bottom: none;
+}
+QTabBar::tab:selected {
+    background-color: #18231f;
+    color: #d9f95b;
+}
+QTabBar::tab:hover {
+    background-color: #22302b;
+}
+QToolBar, QMenuBar {
+    background-color: #18231f;
+    color: #f4f0e8;
+    border: none;
+}
+QMenu {
+    background-color: #18231f;
+    color: #f4f0e8;
+    border: 1px solid #2a3a34;
+}
+QMenu::item:selected {
+    background-color: #d9f95b;
+    color: #18231f;
+}
