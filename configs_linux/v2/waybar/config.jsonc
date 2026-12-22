@@ -4,7 +4,7 @@
     "mod": "dock",
     "exclusive": true,
     "passthrough": false,
-    "height": 30,
+    "height": 34,
     "margin-top": 5,
     "margin-bottom": 0,
     "margin-left": 5,
@@ -34,7 +34,11 @@
     // Module definitions
     "hyprland/workspaces": {
         "format": "{name}",
-        "on-click": "activate"
+        "on-click": "activate",
+        "persistent-workspaces": {
+            "DP-2": [1],
+            "DP-1": [2]
+        }
     },
     "hyprland/window": {
         "format": "{title}"
