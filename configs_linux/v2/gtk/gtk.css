@@ -1,0 +1,63 @@
+/* Patrick Forge GTK overrides: ink #18231f, cream #f4f0e8, acid #d9f95b, coral #ff765f */
+@define-color theme_bg_color #18231f;
+@define-color theme_fg_color #f4f0e8;
+@define-color theme_base_color #1e2d27;
+@define-color theme_text_color #f4f0e8;
+@define-color theme_selected_bg_color #d9f95b;
+@define-color theme_selected_fg_color #18231f;
+@define-color insensitive_bg_color #22302b;
+@define-color insensitive_fg_color #8a9a92;
+@define-color borders #2a3a34;
+@define-color warning_color #ff765f;
+@define-color error_color #ff765f;
+@define-color success_color #d9f95b;
+
+window, dialog, .background {
+    background-color: #18231f;
+    color: #f4f0e8;
+}
+
+headerbar, .titlebar {
+    background-color: #1e2d27;
+    color: #f4f0e8;
+    border-bottom: 1px solid #2a3a34;
+}
+
+button {
+    background-color: #22302b;
+    color: #f4f0e8;
+    border: 1px solid #2a3a34;
+    border-radius: 8px;
+}
+
+button:hover {
+    border-color: #d9f95b;
+}
+
+button:active, button:checked {
+    background-color: #d9f95b;
+    color: #18231f;
+}
+
+entry, textview, treeview, list, .view {
+    background-color: #1e2d27;
+    color: #f4f0e8;
+}
+
+entry:focus {
+    border-color: #d9f95b;
+}
+
+selection, *:selected {
+    background-color: #d9f95b;
+    color: #18231f;
+}
+
+scrollbar slider {
+    background-color: #3a4d44;
+    border-radius: 6px;
+}
+
+scrollbar slider:hover {
+    background-color: #d9f95b;
+}
