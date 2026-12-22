@@ -44,7 +44,7 @@
         "format": "{title}"
     },
     "custom/launcher": {
-        "format": "󰣇",
+        "format": "󰢛",
         "tooltip": true,
         "tooltip-format": "Applications",
         "on-click": "wofi" // Or your preferred app launcher command
