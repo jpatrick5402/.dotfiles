@@ -1,78 +1,150 @@
-/* General Waybar styling */
+/* Patrick Forge theme: ink #18231f, cream #f4f0e8, acid #d9f95b, coral #ff765f */
 * {
     border: none;
-    border-radius: 12px; /* For rounded corners */
-    font-family: "FiraCode NerdFont";
-    font-size: 14px;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 13px;
     min-height: 0;
 }
 
-/* Background and blur */
 window#waybar {
-    background-color: rgba(30, 30, 46, 0.8);
-    transition: all 0.5s ease-in-out;
-    -webkit-box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.5);
-    -moz-box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.5);
+    background-color: rgba(24, 35, 31, 0.88);
+    border: 1px solid rgba(217, 249, 91, 0.35);
+    border-radius: 14px;
+    color: #f4f0e8;
+    transition: all 0.3s ease-in-out;
 }
 
-/* Module styling */
-/* #workspaces, */
 #window,
 #custom-launcher,
-#custom-quicklinks,
 #tray,
 #cpu,
 #memory,
 #disk,
 #network,
 #pulseaudio,
+#bluetooth,
 #battery,
-#clock {
-    margin: 0px 4px;
-    color: #cdd6f4;
+#clock,
+#custom-notifications {
+    margin: 3px 2px;
+    padding: 2px 10px;
+    color: #f4f0e8;
+    background-color: rgba(244, 240, 232, 0.06);
+    border-radius: 10px;
+}
+
+#window {
+    color: rgba(244, 240, 232, 0.75);
+    background-color: transparent;
+}
+
+#custom-launcher {
+    color: #18231f;
+    background-color: #d9f95b;
+    font-size: 16px;
+    padding: 2px 14px;
+}
+
+#custom-launcher:hover {
+    background-color: #ff765f;
+}
+
+#workspaces {
+    margin: 3px 2px;
 }
 
 #workspaces button {
-    background-color: transparent;
-    color: #cdd6f4;
-    border-radius: 8px;
-    margin: 4px;
+    background-color: rgba(244, 240, 232, 0.06);
+    color: rgba(244, 240, 232, 0.7);
+    border-radius: 10px;
+    margin: 0 2px;
+    padding: 2px 12px;
+    transition: all 0.2s ease-in-out;
 }
 
 #workspaces button:hover {
-    background-color: rgba(45, 45, 68, 0.4);
-    border-radius: 8px;
+    background-color: rgba(217, 249, 91, 0.2);
+    color: #f4f0e8;
     box-shadow: none;
 }
 
 #workspaces button.active {
-    background-color: #d33333;
-    color: #1e1e2e;
-    border-radius: 8px;
+    background-color: #ff765f;
+    color: #18231f;
+    font-weight: bold;
 }
 
-#workspaces button.active:hover {
-    color: #cdd6f4;
-    background-color: transparent;
+#workspaces button.urgent {
+    background-color: #ff765f;
+    color: #18231f;
 }
 
-/* Specific module tweaks */
 #cpu {
-    color: #a6e3a1;
+    color: #d9f95b;
 }
 
 #memory {
-    color: #89b4fa;
+    color: #f4f0e8;
 }
 
 #disk {
-    color: #f5c2e7;
+    color: rgba(244, 240, 232, 0.75);
+}
+
+#network {
+    color: #d9f95b;
+}
+
+#network.disconnected {
+    color: #ff765f;
 }
 
 #pulseaudio {
-    color: #f38ba8;
+    color: #ff765f;
+}
+
+#pulseaudio.muted {
+    color: rgba(244, 240, 232, 0.45);
+}
+
+#bluetooth {
+    color: rgba(244, 240, 232, 0.75);
+}
+
+#bluetooth.off {
+    color: rgba(244, 240, 232, 0.35);
+}
+
+#battery {
+    color: #d9f95b;
+}
+
+#battery.warning {
+    color: #ff765f;
 }
 
 #battery.critical {
-    color: #f53c3c;
+    color: #18231f;
+    background-color: #ff765f;
+}
+
+#clock {
+    color: #18231f;
+    background-color: #d9f95b;
+    font-weight: bold;
+}
+
+#custom-notifications {
+    color: #ff765f;
+}
+
+tooltip {
+    background-color: rgba(24, 35, 31, 0.95);
+    border: 1px solid rgba(217, 249, 91, 0.35);
+    border-radius: 10px;
+}
+
+tooltip label {
+    color: #f4f0e8;
 }
