@@ -149,3 +149,15 @@ tooltip {
 tooltip label {
     color: #f4f0e8;
 }
+
+/* Magic (special) workspace indicator */
+#workspaces button.special {
+    color: #d9f95b;
+    border: 1px solid rgba(217, 249, 91, 0.5);
+}
+
+#workspaces button.special.active {
+    background-color: #d9f95b;
+    color: #18231f;
+    font-weight: bold;
+}
