@@ -1,6 +1,6 @@
 configuration {
   modi: "combi,drun,window,run,calc,filebrowser,web:~/.config/rofi/web.sh";
-  combi-modes: "drun,window,calc,web,run";
+  combi-modes: "web,drun,window,calc";
   combi-hide-mode-prefix: true;
   show-icons: true;
   icon-theme: "Papirus-Dark";
