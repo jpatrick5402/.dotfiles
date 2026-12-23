@@ -80,9 +80,11 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("wl-paste --type image --watch cliphist store")
 	-- Land focus on workspace 1 (DP-2) after all monitors finish modeset;
 	-- without this, focus races to whichever monitor initializes last.
-	hl.timer(function()
-		hl.dispatch(hl.dsp.focus({ workspace = "1" }))
-	end, { timeout = 500, type = "oneshot" })
+	for _, delay in ipairs({ 500, 1500, 3000 }) do
+		hl.timer(function()
+			hl.dispatch(hl.dsp.focus({ workspace = "1" }))
+		end, { timeout = delay, type = "oneshot" })
+	end
 end)
 
 -------------------------------
