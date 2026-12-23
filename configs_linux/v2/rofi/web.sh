@@ -6,7 +6,7 @@ if [ -z "" ]; then
   exit 0
 fi
 case "" in
-  *"Open in browser"*) exit 0 ;;
+  *"Open in browser"*) input="$ROFI_INPUT"; [ -z "$input" ] && exit 0; exec "$0" "$input" ;;
   http://*|https://*) url="" ;;
   *.*)
     case "" in
