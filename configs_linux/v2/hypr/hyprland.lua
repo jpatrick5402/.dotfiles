@@ -56,7 +56,7 @@ hl.monitor({
 -- Set programs that you use
 local terminal = "kitty"
 local fileManager = "dolphin"
-local menu = "hyprlauncher"
+local menu = "rofi -show combi" -- PowerToys Run style palette
 local browser = "zen-browser"
 local editor = "neovide"
 

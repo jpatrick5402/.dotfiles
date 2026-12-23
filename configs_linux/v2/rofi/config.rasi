@@ -1,0 +1,14 @@
+configuration {
+  modi: "combi,drun,window,run,calc,filebrowser";
+  combi-modes: "drun,window,calc,run";
+  combi-hide-mode-prefix: true;
+  show-icons: true;
+  icon-theme: "Papirus-Dark";
+  drun-display-format: "{name}";
+  display-combi: "Run";
+  matching: "fuzzy";
+  sort: true;
+  sorting-method: "fzf";
+  kb-cancel: "Escape";
+}
+@theme "patrick-forge"

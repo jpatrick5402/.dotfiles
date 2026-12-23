@@ -77,3 +77,8 @@ fi
 # Dolphin right-click Print (CUPS lp)
 mkdir -p ~/.local/share/kio/servicemenus
 ln -sf ~/.dotfiles/configs_linux/v2/kio/servicemenus/print.desktop ~/.local/share/kio/servicemenus/print.desktop
+
+# Rofi command palette (Win+R)
+mkdir -p ~/.config/rofi
+ln -sf ~/.dotfiles/configs_linux/v2/rofi/config.rasi ~/.config/rofi/config.rasi
+ln -sf ~/.dotfiles/configs_linux/v2/rofi/patrick-forge.rasi ~/.config/rofi/patrick-forge.rasi
