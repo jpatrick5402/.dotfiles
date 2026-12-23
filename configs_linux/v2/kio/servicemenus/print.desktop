@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Service
+MimeType=application/pdf;image/png;image/jpeg;text/plain;
+Actions=print;
+X-KDE-Priority=TopLevel
+Icon=document-print
+
+[Desktop Action print]
+Name=Print
+Icon=document-print
+Exec=lp %F

@@ -73,3 +73,7 @@ if [[ "$response" == "y" || "$response" == "Y" ]]; then
   cd cnijfilter2/
   makepkg -si --noconfirm
 fi
+
+# Dolphin right-click Print (CUPS lp)
+mkdir -p ~/.local/share/kio/servicemenus
+ln -sf ~/.dotfiles/configs_linux/v2/kio/servicemenus/print.desktop ~/.local/share/kio/servicemenus/print.desktop
