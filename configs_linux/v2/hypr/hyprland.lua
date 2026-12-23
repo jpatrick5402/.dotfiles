@@ -268,6 +268,8 @@ hl.config({
 		force_default_wallpaper = -1, -- -1: no default wallpaper, hyprpaper owns the background
 		disable_hyprland_logo = true, -- no logo flash before hyprpaper loads
 		background_color = "rgba(18231fff)", -- ink while hyprpaper starts
+		key_press_enables_dpms = true, -- wake monitors from lock-dpms off
+		mouse_move_enables_dpms = true,
 	},
 })
 
