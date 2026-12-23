@@ -401,7 +401,6 @@ hl.bind(mainMod .. " + PRINT", hl.dsp.exec_cmd('grim -g "$(slurp)" - | magick - 
 hl.bind(mainMod .. " + CTRL + PRINT", hl.dsp.exec_cmd('grim -g "$(slurp)" - | magick - -shave 1x1 PNG:- | swappy -f -'))
 -- General
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
-hl.bind(mainMod .. " + R", hl.dsp.exec_cmd('pkill wofi; wofi --show drun -p "Apps"'))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 
