@@ -1,5 +1,6 @@
 #!/bin/sh
 # Rofi script mode: open typed URL/domain, else web search.
+echo "$(date) retv=$ROFI_RETV arg=$1 input=$ROFI_INPUT" >> /tmp/rofi-web.log
 input="$1"
 [ -z "$input" ] && input="$ROFI_INPUT"
 case "$input" in
