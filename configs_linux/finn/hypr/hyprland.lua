@@ -409,7 +409,7 @@ hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 -- Swap windows between main (DP-2, workspace 1) and DP-1 (workspace 2).
 -- Workspaces stay pinned to their monitors; only the windows trade places,
 -- so waybar indicators/titles stay correct.
-hl.bind(mainMod .. " + SHIFT + Tab", function()
+hl.bind(mainMod .. " + Tab", function()
 	local ws1 = hl.get_workspace_windows(1)
 	local ws2 = hl.get_workspace_windows(2)
 	for _, w in ipairs(ws1) do
