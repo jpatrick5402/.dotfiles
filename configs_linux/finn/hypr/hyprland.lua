@@ -420,9 +420,33 @@ hl.bind(mainMod .. " + SHIFT + Tab", function()
 	end
 end)
 
+-- Alt+Tab across ALL workspaces, most-recently-used order.
+-- Repeated presses within 800ms keep cycling the snapshot list.
+local alt_tab_list, alt_tab_idx = nil, 0
 hl.bind("ALT + Tab", function()
-	hl.dispatch(hl.dsp.window.cycle_next())
+	if not alt_tab_list then
+		alt_tab_list = {}
+		for _, w in ipairs(hl.get_windows()) do
+			if w.mapped and not w.hidden then
+				table.insert(alt_tab_list, w)
+			end
+		end
+		table.sort(alt_tab_list, function(a, b)
+			return a.focus_history_id < b.focus_history_id
+		end)
+		alt_tab_idx = 1
+	end
+	if #alt_tab_list < 2 then
+		alt_tab_list = nil
+		return
+	end
+	alt_tab_idx = alt_tab_idx % #alt_tab_list + 1
+	local target = alt_tab_list[alt_tab_idx]
+	hl.dispatch(hl.dsp.focus({ window = target }))
 	hl.dispatch(hl.dsp.window.bring_to_top())
+	hl.timer(function()
+		alt_tab_list = nil
+	end, { timeout = 800, type = "oneshot" })
 end)
 
 --------------------------------
