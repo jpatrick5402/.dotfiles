@@ -1,18 +1,18 @@
 #!/bin/sh
 # Rofi script mode: open typed URL/domain, else web search.
-input=""
-if [ -z "" ]; then
+input="$1"
+[ -z "$input" ] && input="$ROFI_INPUT"
+case "$input" in
+  *"Open in browser"*) input="$ROFI_INPUT" ;;
+esac
+if [ -z "$input" ]; then
   printf "Open in browser: type a URL or search, then Ctrl+Enter\0icon\x1fweb-browser\n"
   exit 0
 fi
-case "" in
-  *"Open in browser"*) input="$ROFI_INPUT"; [ -z "$input" ] && exit 0; exec "$0" "$input" ;;
-  http://*|https://*) url="" ;;
-  *.*)
-    case "" in
-      *" "*) url="https://duckduckgo.com/?q=" ;;
-      *) url="https://" ;;
-    esac ;;
-  *) url="https://duckduckgo.com/?q=" ;;
+case "$input" in
+  http://*|https://*) url="$input" ;;
+  *" "*) url="https://duckduckgo.com/?q=$(printf %s "$input" | sed 's/ /+/g')" ;;
+  *.*) url="https://$input" ;;
+  *) url="https://duckduckgo.com/?q=$(printf %s "$input" | sed 's/ /+/g')" ;;
 esac
-setsid zen-browser "" >/dev/null 2>&1 &
+setsid zen-browser "$url" >/dev/null 2>&1 &
