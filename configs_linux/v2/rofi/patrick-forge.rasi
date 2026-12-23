@@ -6,7 +6,7 @@
 }
 window {
   width: 640px; location: center; anchor: center;
-  background-color: #18231fe6; border: 2px; border-color: @acid; border-radius: 14px;
+  background-color: #18231f; border: 2px; border-color: @acid; border-radius: 14px;
   padding: 14px;
 }
 mainbox { children: [ inputbar, listview ]; spacing: 10px; }
@@ -19,5 +19,9 @@ entry { placeholder: "Type to search apps, windows, commands, or math..."; place
 listview { lines: 10; spacing: 4px; scrollbar: false; }
 element { padding: 8px 10px; border-radius: 8px; }
 element selected { background-color: @acid; text-color: @ink; }
+element-text selected { text-color: @ink; }
+element-text { text-color: @cream; }
+entry { text-color: @cream; }
+inputbar { background-color: #2a3a33; }
 element-icon { size: 1.2em; margin: 0 8px 0 0; }
 element-text { vertical-align: 0.5; }
