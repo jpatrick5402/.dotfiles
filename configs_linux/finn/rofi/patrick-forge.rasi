@@ -9,7 +9,7 @@ window {
   background-color: #18231f; border: 2px; border-color: @acid; border-radius: 14px;
   padding: 14px;
 }
-mainbox { children: [ inputbar, listview ]; spacing: 10px; }
+mainbox { children: [ inputbar, message, listview ]; spacing: 10px; }
 inputbar {
   children: [ prompt, entry ]; spacing: 8px; padding: 8px 10px;
   background-color: #ffffff14; border-radius: 10px;

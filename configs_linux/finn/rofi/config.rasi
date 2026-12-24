@@ -1,5 +1,5 @@
 configuration {
-  modi: "combi,drun,window,run,filebrowser,calc:~/.config/rofi/calc.sh,web:~/.config/rofi/web.sh";
+  modi: "combi,drun,window,run,calc,filebrowser,web:~/.config/rofi/web.sh";
   combi-modes: "web,drun,window,calc";
   combi-hide-mode-prefix: true;
   show-icons: true;
