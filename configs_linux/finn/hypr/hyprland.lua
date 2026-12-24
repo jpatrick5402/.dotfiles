@@ -394,8 +394,8 @@ hl.bind(
 -- Clipboard History (Vicinae)
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("vicinae cmd launch clipboard:history"))
 -- Screenshots
-hl.bind(mainMod .. " + PRINT", hl.dsp.exec_cmd("~/.dotfiles/configs_linux/finn/hypr/screenshot.sh"))
-hl.bind(mainMod .. " + CTRL + PRINT", hl.dsp.exec_cmd("~/.dotfiles/configs_linux/finn/hypr/screenshot.sh edit"))
+hl.bind("PRINT", hl.dsp.exec_cmd("~/.dotfiles/configs_linux/finn/hypr/screenshot.sh"))
+hl.bind("CTRL + PRINT", hl.dsp.exec_cmd("~/.dotfiles/configs_linux/finn/hypr/screenshot.sh edit"))
 -- General
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
