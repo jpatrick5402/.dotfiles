@@ -83,7 +83,6 @@ hl.on("hyprland.start", function()
 	for _, delay in ipairs({ 500, 1500, 3000 }) do
 		hl.timer(function()
 			hl.dispatch(hl.dsp.focus({ workspace = "1" }))
-	if ws2[1] then hl.dispatch(hl.dsp.focus({ window = ws2[1] })) end
 		end, { timeout = delay, type = "oneshot" })
 	end
 end)
