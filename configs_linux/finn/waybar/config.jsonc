@@ -55,7 +55,7 @@
         "format": "󰢛",
         "tooltip": true,
         "tooltip-format": "Applications",
-        "on-click": "vicinae toggle"
+        "on-click": "true"
     },
     "tray": {
         "icon-size": 18,
