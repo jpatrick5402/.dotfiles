@@ -119,8 +119,8 @@
     },
     "clock": {
         "interval": 1,
-        "format": "󰃰 {:%a %b %d %H:%M:%S}",
-        "tooltip-format": "{:%Y %B %d %H:%M:%S}"
+        "format": "󰃰 {:%a %b %d %I:%M:%S %p}",
+        "tooltip-format": "{:%Y %B %d %I:%M:%S %p}"
     },
     "custom/notifications": {
         "format": " ",
