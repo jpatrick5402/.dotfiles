@@ -496,9 +496,9 @@ hl.window_rule({
 	float = true,
 })
 
--- Force Fallout 4 to open on your main monitor and workspace
+-- Force all Steam games to open on your main monitor and workspace
 hl.window_rule({
-	match = { class = "steam_app_377160" },
+	match = { class = "steam_app_.*" },
 	monitor = "DP-2", -- Replace with your output from 'hyprctl monitors'
 	workspace = "1",
 })
