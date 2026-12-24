@@ -5,5 +5,11 @@
 	"theme": {
 		"light": { "name": "patrick-forge", "icon_theme": "Papirus-Dark" },
 		"dark": { "name": "patrick-forge", "icon_theme": "Papirus-Dark" }
+	},
+	"launcher_window": {
+		"opacity": 0.92,
+		"material": "blur",
+		"rounding": 14,
+		"client_side_decorations": { "enabled": true, "border_width": 2 }
 	}
 }

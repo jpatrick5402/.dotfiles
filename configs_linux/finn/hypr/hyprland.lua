@@ -389,7 +389,7 @@ hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true 
 hl.bind(
 	mainMod .. " + X",
 	hl.dsp.exec_cmd(
-		'pkill wofi; printf "Shutdown\nRestart" | wofi --dmenu -i -p "Power Options" | xargs -I {} sh -c \'case "{}" in Shutdown) shutdown now ;; Restart) reboot ;; esac\''
+		"~/.dotfiles/configs_linux/finn/vicinae/power-menu.sh"
 	)
 )
 -- Clipboard History (Vicinae)

@@ -55,7 +55,7 @@
         "format": "󰢛",
         "tooltip": true,
         "tooltip-format": "Applications",
-        "on-click": "rofi -show combi"
+        "on-click": "vicinae toggle"
     },
     "tray": {
         "icon-size": 18,
@@ -126,6 +126,6 @@
         "format": " ",
         "tooltip": true,
         "tooltip-format": "notifications",
-        "on-click": "makoctl history | awk '/^Notification/{if (NR!=1) print \"\"; printf \"%s\", $0; next} /App name:/{printf \"\t%s\", $0; next} /Urgency:/{printf \"\t%s\", $0} END {print \"\"}' | wofi --dmenu -i -p \"Notification History\" | wl-copy",
+        "on-click": "~/.dotfiles/configs_linux/finn/vicinae/notif-history.sh",
     }
 }
