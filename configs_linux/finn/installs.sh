@@ -83,3 +83,10 @@ mkdir -p ~/.config/rofi
 ln -sf ~/.dotfiles/configs_linux/finn/rofi/config.rasi ~/.config/rofi/config.rasi
 ln -sf ~/.dotfiles/configs_linux/finn/rofi/patrick-forge.rasi ~/.config/rofi/patrick-forge.rasi
 ln -sf ~/.dotfiles/configs_linux/finn/rofi/web.sh ~/.config/rofi/web.sh
+
+# Vicinae launcher (trial alongside rofi)
+yay -S --needed vicinae-bin
+mkdir -p ~/.config/vicinae ~/.local/share/vicinae/themes
+ln -sf ~/.dotfiles/configs_linux/finn/vicinae/settings.json ~/.config/vicinae/settings.json
+ln -sf ~/.dotfiles/configs_linux/finn/vicinae/themes/patrick-forge.toml ~/.local/share/vicinae/themes/patrick-forge.toml
+systemctl --user enable vicinae.service

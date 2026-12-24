@@ -1,0 +1,29 @@
+[meta]
+version = 1
+name = "Patrick Forge"
+description = "Ink, cream, acid, coral"
+variant = "dark"
+
+[colors.core]
+background = "#18231f"
+foreground = "#f4f0e8"
+secondary_background = "#121a17"
+border = "#d9f95b"
+accent = "#d9f95b"
+
+[colors.accents]
+blue = "#83a598"
+green = "#d9f95b"
+magenta = "#d3869b"
+orange = "#ff765f"
+purple = "#b16286"
+red = "#ff765f"
+yellow = "#d9f95b"
+cyan = "#83a598"
+
+[colors.list.item.selection]
+background = "#2a3a33"
+secondary_background = "#33463d"
+
+[colors.grid.item]
+background = "#2a3a33"
