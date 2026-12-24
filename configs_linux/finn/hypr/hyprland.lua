@@ -413,7 +413,7 @@ hl.bind(mainMod .. " + Tab", function()
 	for _, w in ipairs(ws2) do
 		hl.dispatch(hl.dsp.window.move({ window = w, workspace = 1, follow = false }))
 	end
-thl.dispatch(hl.dsp.focus({ workspace = "1" }))
+	hl.dispatch(hl.dsp.focus({ workspace = "1" }))
 end)
 
 -- Alt+Tab across ALL workspaces, most-recently-used order.
