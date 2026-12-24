@@ -1,15 +1,33 @@
 {
 	"$schema": "https://vicinae.com/schemas/config.json",
-	"telemetry": { "system_info": false },
-	"font": { "normal": { "family": "JetBrainsMono Nerd Font" } },
+	"telemetry": {
+		"system_info": false
+	},
+	"font": {
+		"normal": {
+			"family": "JetBrainsMono Nerd Font"
+		}
+	},
 	"theme": {
-		"light": { "name": "patrick-forge", "icon_theme": "Papirus-Dark" },
-		"dark": { "name": "patrick-forge", "icon_theme": "Papirus-Dark" }
+		"light": {
+			"name": "patrick-forge",
+			"icon_theme": "Papirus-Dark"
+		},
+		"dark": {
+			"name": "patrick-forge",
+			"icon_theme": "Papirus-Dark"
+		}
 	},
 	"launcher_window": {
 		"opacity": 0.92,
 		"material": "blur",
 		"rounding": 14,
-		"client_side_decorations": { "enabled": true, "border_width": 2 }
+		"client_side_decorations": {
+			"enabled": true,
+			"border_width": 2
+		}
+	},
+	"tray": {
+		"enabled": false
 	}
 }
