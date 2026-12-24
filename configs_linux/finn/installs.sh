@@ -90,3 +90,4 @@ mkdir -p ~/.config/vicinae ~/.local/share/vicinae/themes
 ln -sf ~/.dotfiles/configs_linux/finn/vicinae/settings.json ~/.config/vicinae/settings.json
 ln -sf ~/.dotfiles/configs_linux/finn/vicinae/themes/patrick-forge.toml ~/.local/share/vicinae/themes/patrick-forge.toml
 systemctl --user enable vicinae.service
+ln -sf ~/.dotfiles/configs_linux/finn/Xresources ~/.Xresources
