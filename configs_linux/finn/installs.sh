@@ -82,3 +82,5 @@ ln -sf ~/.dotfiles/configs_linux/finn/kio/servicemenus/print.desktop ~/.local/sh
 mkdir -p ~/.config/rofi
 ln -sf ~/.dotfiles/configs_linux/finn/rofi/config.rasi ~/.config/rofi/config.rasi
 ln -sf ~/.dotfiles/configs_linux/finn/rofi/patrick-forge.rasi ~/.config/rofi/patrick-forge.rasi
+ln -sf ~/.dotfiles/configs_linux/finn/rofi/calc.sh ~/.config/rofi/calc.sh
+ln -sf ~/.dotfiles/configs_linux/finn/rofi/web.sh ~/.config/rofi/web.sh
