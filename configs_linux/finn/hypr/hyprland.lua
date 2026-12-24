@@ -392,13 +392,8 @@ hl.bind(
 		'pkill wofi; printf "Shutdown\nRestart" | wofi --dmenu -i -p "Power Options" | xargs -I {} sh -c \'case "{}" in Shutdown) shutdown now ;; Restart) reboot ;; esac\''
 	)
 )
--- Clipboard History
-hl.bind(
-	mainMod .. " + V",
-	hl.dsp.exec_cmd(
-		'pkill wofi; cliphist list | wofi --dmenu -p "Clipboard History" --width 70% | cliphist decode | wl-copy'
-	)
-)
+-- Clipboard History (Vicinae)
+hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("vicinae cmd launch clipboard:history"))
 -- Screenshots
 hl.bind(mainMod .. " + PRINT", hl.dsp.exec_cmd('grim -g "$(slurp)" - | magick - -shave 1x1 PNG:- | wl-copy --type image/png'))
 hl.bind(mainMod .. " + CTRL + PRINT", hl.dsp.exec_cmd('grim -g "$(slurp)" - | magick - -shave 1x1 PNG:- | swappy -f -'))
