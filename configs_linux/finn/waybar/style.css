@@ -105,6 +105,10 @@ window#waybar {
     color: #ff765f;
 }
 
+#pulseaudio.source-muted {
+    color: #ff765f;
+}
+
 #pulseaudio.muted {
     color: rgba(244, 240, 232, 0.45);
 }

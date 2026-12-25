@@ -85,13 +85,18 @@
         "tooltip-format-disconnected": "Disconnected"
     },
     "pulseaudio": {
-        "format": "{icon} {volume}%",
-        "format-bluetooth": "󰂱 {volume}%",
-        "format-muted": "󰖁",
+        "format": "{icon} {volume}%{format_source}",
+        "format-bluetooth": "󰂱 {volume}%{format_source}",
+        "format-muted": "󰖁{format_source}",
+        "format-source": "",
+        "format-source-muted": "  󰍭",
         "format-icons": {
             "default": ""
         },
         "on-click": "pavucontrol",
+        "on-click-right": "pactl set-source-mute @DEFAULT_SOURCE@ toggle",
+        "tooltip-format": "{desc} {volume}%
+Right-click: toggle mic mute",
         "on-scroll-up": "pactl set-sink-volume @DEFAULT_SINK@ +5%",
         "on-scroll-down": "pactl set-sink-volume @DEFAULT_SINK@ -5%"
     },
