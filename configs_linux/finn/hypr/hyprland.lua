@@ -70,6 +70,7 @@ local editor = "neovide"
 
 hl.on("hyprland.start", function()
 	hl.exec_cmd("waybar")
+	hl.exec_cmd("xrandr --output DP-2 --primary") -- games otherwise detect portrait HDMI-A-1
 	hl.exec_cmd("hyprpaper")
 	hl.exec_cmd("hypridle")
 	hl.exec_cmd("~/.dotfiles/configs_linux/finn/hypr/lock-dpms.sh") -- monitors off 10s after lock
