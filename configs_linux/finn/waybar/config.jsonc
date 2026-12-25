@@ -54,7 +54,48 @@
     "custom/launcher": {
         "format": "󰢛",
         "tooltip": true,
-        \"tooltip-format\": \"{desc} {volume}% - right-click toggles mic mute\",
+        "tooltip-format": "Applications",
+        "on-click": "true"
+    },
+    "tray": {
+        "icon-size": 18,
+        "spacing": 10
+    },
+
+    "cpu": {
+        "format": " {usage}%",
+        "on-click": "kitty btop",
+    },
+    "memory": {
+        "format": "󰍛 {}%",
+        "on-click": "kitty btop",
+    },
+    "disk": {
+        "format": "󰋊 {percentage_used}%",
+        "tooltip": true,
+        "path": "/",
+        "on-click": "baobab",
+    },
+    "network": {
+        "format-wifi": "󰤨 {signalStrength}%",
+        "format-ethernet": "󰈀 {ifname}",
+        "format-disconnected": "󰤮",
+        "tooltip-format-wifi": "Signal: {signalStrength}% ({essid})",
+        "tooltip-format-ethernet": "{ifname}: {ipaddr}/{cidr}",
+        "tooltip-format-disconnected": "Disconnected"
+    },
+    "pulseaudio": {
+        "format": "{icon} {volume}%{format_source}",
+        "format-bluetooth": "󰂱 {volume}%{format_source}",
+        "format-muted": "󰖁{format_source}",
+        "format-source": "",
+        "format-source-muted": "  󰍭",
+        "format-icons": {
+            "default": ""
+        },
+        "on-click": "pavucontrol",
+        "on-click-right": "pactl set-source-mute @DEFAULT_SOURCE@ toggle",
+        "tooltip-format": "{desc} {volume}% - right-click toggles mic mute",
         "on-scroll-up": "pactl set-sink-volume @DEFAULT_SINK@ +5%",
         "on-scroll-down": "pactl set-sink-volume @DEFAULT_SINK@ -5%"
     },
