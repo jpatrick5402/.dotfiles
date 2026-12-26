@@ -25,6 +25,9 @@
 		"client_side_decorations": {
 			"enabled": true,
 			"border_width": 2
+		},
+		"layer_shell": {
+			"layer": "overlay"
 		}
 	},
 	"tray": {
