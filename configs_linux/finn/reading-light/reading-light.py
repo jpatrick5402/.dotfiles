@@ -39,7 +39,7 @@ def hypr_monitors():
 
 class ReadingLight:
     def __init__(self):
-        self.intensity = 1.0
+        self.intensity = 0.72
         self.lamp_window = None
         self.windows = []
         display = Gdk.Display.get_default()
@@ -79,7 +79,7 @@ class ReadingLight:
 
         is_lamp = name == LAMP_MONITOR
         if is_lamp:
-            win._rl_color = (1.0, 0.945, 0.863, 1.0)
+            win._rl_color = (0.72, 0.42, 0.19, 1.0)  # ~2000K amber at 72%
             self.lamp_window = win
             label = Gtk.Label(label="click or Esc to close  ·  scroll adjusts brightness")
             label.set_halign(Gtk.Align.CENTER)
@@ -121,7 +121,7 @@ class ReadingLight:
         if self.lamp_window:
             # Fade the warm panel toward black for a dimmer lamp.
             i = self.intensity
-            self.lamp_window._rl_color = (i, 0.945 * i, 0.863 * i, 1.0)
+            self.lamp_window._rl_color = (i, 0.58 * i, 0.26 * i, 1.0)
             self.lamp_window.queue_draw()
 
     def on_key(self, _win, event):
