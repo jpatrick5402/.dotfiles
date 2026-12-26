@@ -60,6 +60,7 @@ grep -q '^stylesheets' ~/.config/qt6ct/qt6ct.conf 2>/dev/null && sed -i "s|^styl
 ln -sf ~/.dotfiles/configs_linux/finn/kde/PatrickForge.colors ~/.local/share/color-schemes/PatrickForge.colors
 kwriteconfig6 --file kdeglobals --group General --key ColorScheme PatrickForge
 ln -sf ~/.dotfiles/configs_linux/finn/applications/btop.desktop ~/.local/share/applications/btop.desktop
+ln -sf ~/.dotfiles/configs_linux/finn/applications/reading-light.desktop ~/.local/share/applications/reading-light.desktop
 # SDDM theme (needs sudo, run manually):
 # sudo sh ~/.dotfiles/configs_linux/finn/sddm/install.sh
 
