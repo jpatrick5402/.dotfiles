@@ -58,7 +58,12 @@ class ReadingLight:
 
     def make_window(self, monitor, name):
         win = Gtk.Window()
+        visual = win.get_screen().get_rgba_visual()
+        if visual:
+            win.set_visual(visual)
         win.set_app_paintable(True)
+        win._rl_color = (0, 0, 0, DARK_ALPHA)
+        win.connect("draw", self.on_draw)
         GtkLayerShell.init_for_window(win)
         GtkLayerShell.set_layer(win, GtkLayerShell.Layer.OVERLAY)
         GtkLayerShell.set_monitor(win, monitor)
@@ -73,9 +78,8 @@ class ReadingLight:
         GtkLayerShell.set_keyboard_mode(win, GtkLayerShell.KeyboardMode.EXCLUSIVE)
 
         is_lamp = name == LAMP_MONITOR
-        css = Gtk.CssProvider()
         if is_lamp:
-            css.load_from_data(b"window { background-color: #fff1dc; }")
+            win._rl_color = (1.0, 0.945, 0.863, 1.0)
             self.lamp_window = win
             label = Gtk.Label(label="click or Esc to close  ·  scroll adjusts brightness")
             label.set_halign(Gtk.Align.CENTER)
@@ -90,12 +94,7 @@ class ReadingLight:
             )
             win.add(label)
         else:
-            css.load_from_data(
-                f"window {{ background-color: rgba(0, 0, 0, {DARK_ALPHA}); }}".encode()
-            )
-        win.get_style_context().add_provider(
-            css, Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION
-        )
+            pass
 
         win.add_events(
             Gdk.EventMask.BUTTON_PRESS_MASK
@@ -109,19 +108,21 @@ class ReadingLight:
         win.show_all()
         self.windows.append(win)
 
+    @staticmethod
+    def on_draw(win, cr):
+        r, g, b, a = win._rl_color
+        cr.set_source_rgba(r, g, b, a)
+        cr.set_operator(1)  # SOURCE
+        cr.paint()
+        return False
+
     def set_intensity(self, value):
         self.intensity = max(0.15, min(1.0, value))
         if self.lamp_window:
             # Fade the warm panel toward black for a dimmer lamp.
-            r, g, b = 255, 241, 220
             i = self.intensity
-            css = Gtk.CssProvider()
-            css.load_from_data(
-                f"window {{ background-color: rgb({int(r*i)}, {int(g*i)}, {int(b*i)}); }}".encode()
-            )
-            self.lamp_window.get_style_context().add_provider(
-                css, Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION + 1
-            )
+            self.lamp_window._rl_color = (i, 0.945 * i, 0.863 * i, 1.0)
+            self.lamp_window.queue_draw()
 
     def on_key(self, _win, event):
         if event.keyval == Gdk.KEY_Escape:
