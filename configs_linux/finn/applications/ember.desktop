@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Ember
+Comment=Open Ember AI harness
+Exec=xdg-open https://jake.tail90b729.ts.net:8787
+Icon=weather-clear-night
+Terminal=false
+Categories=Utility;Network;
+Keywords=ai;chat;assistant;ember;
