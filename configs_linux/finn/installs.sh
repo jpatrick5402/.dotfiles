@@ -61,6 +61,7 @@ ln -sf ~/.dotfiles/configs_linux/finn/kde/PatrickForge.colors ~/.local/share/col
 kwriteconfig6 --file kdeglobals --group General --key ColorScheme PatrickForge
 ln -sf ~/.dotfiles/configs_linux/finn/applications/btop.desktop ~/.local/share/applications/btop.desktop
 ln -sf ~/.dotfiles/configs_linux/finn/applications/reading-light.desktop ~/.local/share/applications/reading-light.desktop
+mkdir -p ~/.local/share/icons/hicolor/scalable/apps && ln -sf ~/.dotfiles/pictures/reading-light.svg ~/.local/share/icons/hicolor/scalable/apps/reading-light.svg
 # SDDM theme (needs sudo, run manually):
 # sudo sh ~/.dotfiles/configs_linux/finn/sddm/install.sh
 
