@@ -174,3 +174,49 @@ menuitem:hover {
     background-color: #2a3a34;
     color: #f4f0e8;
 }
+
+/* Medium grey buttons with legible labels (white Adwaita buttons were unreadable) */
+button,
+headerbar button,
+.titlebar button,
+.path-bar button,
+toolbar button,
+combobox button,
+dropdown button,
+button.suggested-action,
+button.destructive-action {
+    background-color: #5c5c5c;
+    background-image: none;
+    color: #f4f0e8;
+    border: 1px solid #707070;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+button label,
+button.suggested-action label,
+button.destructive-action label {
+    color: #f4f0e8;
+}
+
+button:hover,
+headerbar button:hover,
+.titlebar button:hover,
+.path-bar button:hover,
+button.suggested-action:hover {
+    background-color: #707070;
+    border-color: #d9f95b;
+    color: #f4f0e8;
+}
+
+button:active,
+button:checked,
+button.suggested-action:active {
+    background-color: #d9f95b;
+    color: #18231f;
+}
+
+button:active label,
+button:checked label {
+    color: #18231f;
+}
