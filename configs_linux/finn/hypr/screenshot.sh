@@ -1,21 +1,14 @@
 #!/bin/sh
-# Freeze-frame screenshot: hyprpicker freezes the displays, slurp selects
-# on the frozen frame, grim captures it. Fast content can't escape.
+# Region screenshot without hyprpicker freeze: the freeze layer was
+# SIGBUS-crashing hyprpicker and taking Hyprland down with it
+# (2026-12-28). slurp + grim alone is stable.
 tmp=$(mktemp /tmp/shot-XXXXXX.png)
 trap 'rm -f "$tmp"' EXIT
-hyprpicker -r -z -q &
-picker=$!
-sleep 0.2
-geom=$(slurp)
-if [ -z "$geom" ]; then
-    kill -9 "$picker" 2>/dev/null
-    exit 1
-fi
-grim -g "$geom" "$tmp"
-kill -9 "$picker" 2>/dev/null
-wait "$picker" 2>/dev/null
+geom=$(slurp) || exit 1
+[ -n "$geom" ] || exit 1
+grim -g "$geom" "$tmp" || exit 1
 if [ "$1" = "edit" ]; then
-    magick "$tmp" -shave 1x1 PNG:- | swappy -f -
+    swappy -f "$tmp"
 else
-    magick "$tmp" -shave 1x1 PNG:- | wl-copy --type image/png
+    wl-copy --type image/png < "$tmp"
 fi
