@@ -83,7 +83,7 @@ hl.on("hyprland.start", function()
 	-- without this, focus races to whichever monitor initializes last.
 	for _, delay in ipairs({ 500, 1500, 3000 }) do
 		hl.timer(function()
-			hl.dispatch(hl.dsp.focus({ workspace = "1" }))
+			hl.dispatch(hl.dsp.focus({ monitor = "DP-2" }))
 		end, { timeout = delay, type = "oneshot" })
 	end
 end)
@@ -408,7 +408,7 @@ hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 -- Tradeoff: workspace numbers travel with their windows.
 hl.bind(mainMod .. " + Tab", function()
 	hl.dispatch(hl.dsp.workspace.swap_monitors({ monitor1 = "DP-2", monitor2 = "DP-1" }))
-	hl.dispatch(hl.dsp.focus({ workspace = "1" }))
+	hl.dispatch(hl.dsp.focus({ monitor = "DP-2" }))
 end)
 
 -- Alt+Tab across ALL workspaces, most-recently-used order.
