@@ -406,7 +406,7 @@ hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 -- each workspace is on. Windows are never moved, so the dwindle layout
 -- tree and every window position/size ratio are retained exactly.
 -- Tradeoff: workspace numbers travel with their windows.
-hl.bind(mainMod .. " + Tab", hl.dsp.exec_cmd("hyprctl dispatch swapactiveworkspaces DP-2 DP-1"))
+hl.bind(mainMod .. " + Tab", hl.dsp.workspace.swap_monitors({ monitor1 = "DP-2", monitor2 = "DP-1" }))
 
 -- Alt+Tab across ALL workspaces, most-recently-used order.
 -- Repeated presses within 800ms keep cycling the snapshot list.
