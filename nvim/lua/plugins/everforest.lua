@@ -4,12 +4,12 @@ local pf = {
 	ink_dark = "#121a17",
 	ink_light = "#22302a",
 	cream = "#f4f0e8",
-	cream_dim = "#c9c4b8",
+	cream_dim = "#d8d2c2",
 	acid = "#d9f95b",
 	acid_dim = "#b8d94e",
 	coral = "#ff765f",
 	coral_dim = "#e05a44",
-	muted = "#7d8b82",
+	muted = "#8fae94",
 }
 
 return {
@@ -97,6 +97,32 @@ return {
 				hl.DiffDelete = { bg = "#3d2620" }
 				hl.DiffChange = { bg = pf.ink_light }
 				hl.DiffText = { bg = "#4a3a28" }
+
+				-- No grey anywhere: remaining chrome gets ink/sage/cream
+				hl.NormalNC = { fg = pf.cream_dim, bg = pf.ink }
+				hl.NonText = { fg = pf.ink_light }
+				hl.SpecialKey = { fg = pf.muted }
+				hl.Folded = { fg = pf.muted, bg = pf.ink_light }
+				hl.FoldColumn = { fg = pf.muted, bg = pf.ink }
+				hl.EndOfBuffer = { fg = pf.ink, bg = pf.ink }
+				hl.Conceal = { fg = pf.muted }
+				hl.Directory = { fg = pf.acid_dim }
+				hl.Title = { fg = pf.coral, bold = true }
+				hl.MoreMsg = { fg = pf.acid_dim }
+				hl.Question = { fg = pf.acid_dim }
+				hl.WarningMsg = { fg = pf.coral }
+				hl.ErrorMsg = { fg = pf.coral, bold = true }
+				hl.QuickFixLine = { bg = pf.ink_light }
+				hl.CursorColumn = { bg = pf.ink_light }
+				hl.ColorColumn = { bg = pf.ink_light }
+				hl.SpellBad = { sp = pf.coral, undercurl = true }
+				hl.SpellCap = { sp = pf.acid_dim, undercurl = true }
+				hl.PmenuThumb = { bg = pf.muted }
+				hl.PmenuSbar = { bg = pf.ink_light }
+				hl.Whitespace = { fg = pf.ink_light }
+				hl.IndentBlanklineChar = { fg = pf.ink_light }
+				hl.IblIndent = { fg = pf.ink_light }
+				hl.IblScope = { fg = pf.coral_dim }
 
 				-- Neo-tree and centered-prose padding
 				hl.NeoTreeNormal = { fg = pf.cream_dim, bg = pf.ink }
