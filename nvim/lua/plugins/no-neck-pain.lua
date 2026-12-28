@@ -13,6 +13,10 @@ return {
 				enableOnTabEnter = false,
 			},
 			buffers = {
+			colors = {
+				background = "#1d2a24",
+				blend = 0,
+			},
 			wo = {
 				number = false,
 				relativenumber = false,
