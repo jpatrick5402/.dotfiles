@@ -402,21 +402,11 @@ hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 
--- Swap windows between main (DP-2, workspace 1) and DP-1 (workspace 2).
--- Workspaces stay pinned to their monitors; only the windows trade places,
--- so waybar indicators/titles stay correct.
-hl.bind(mainMod .. " + Tab", function()
-	local ws1 = hl.get_workspace_windows(1)
-	local ws2 = hl.get_workspace_windows(2)
-	for _, w in ipairs(ws1) do
-		hl.dispatch(hl.dsp.window.move({ window = w, workspace = 2, follow = false }))
-	end
-	for _, w in ipairs(ws2) do
-		hl.dispatch(hl.dsp.window.move({ window = w, workspace = 1, follow = false }))
-	end
-	hl.dispatch(hl.dsp.focus({ workspace = "1" }))
-	if ws2[1] then hl.dispatch(hl.dsp.focus({ window = ws2[1] })) end
-end)
+-- Swap workspaces between main (DP-2) and DP-1 by trading which monitor
+-- each workspace is on. Windows are never moved, so the dwindle layout
+-- tree and every window position/size ratio are retained exactly.
+-- Tradeoff: workspace numbers travel with their windows.
+hl.bind(mainMod .. " + Tab", hl.dsp.exec_cmd("hyprctl dispatch swapactiveworkspaces DP-2 DP-1"))
 
 -- Alt+Tab across ALL workspaces, most-recently-used order.
 -- Repeated presses within 800ms keep cycling the snapshot list.
