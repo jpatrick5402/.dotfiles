@@ -132,6 +132,13 @@ return {
 				hl.NeoTreeRootName = { fg = pf.coral, bold = true }
 				hl.NeoTreeCursorLine = { bg = pf.ink_light }
 				hl.NoNeckPainBackground = { bg = pf.ink }
+				hl.NeoTreeEndOfBuffer = { fg = pf.ink, bg = pf.ink }
+				hl.NeoTreeWinSeparator = { fg = pf.ink, bg = pf.ink }
+				hl.NeoTreeTabActive = { fg = pf.cream, bg = pf.ink }
+				hl.NeoTreeTabInactive = { fg = pf.muted, bg = pf.ink }
+				hl.NeoTreeTabSeparatorActive = { fg = pf.ink, bg = pf.ink }
+				hl.NeoTreeTabSeparatorInactive = { fg = pf.ink, bg = pf.ink }
+				hl.StartupBackground = { bg = pf.ink }
 			end,
 		})
 	end,
