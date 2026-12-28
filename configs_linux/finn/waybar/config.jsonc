@@ -42,11 +42,8 @@
             "special:magic": "\u2726"
         },
         "show-special": true,
-        "on-click": "activate",
-        "persistent-workspaces": {
-            "DP-2": [1],
-            "DP-1": [2]
-        }
+        "all-outputs": false,
+        "on-click": "activate"
     },
     "hyprland/window": {
         "format": "{title}"
