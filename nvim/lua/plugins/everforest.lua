@@ -27,8 +27,8 @@ return {
 
 				-- Editor chrome
 				hl.Normal = { fg = pf.cream, bg = pf.ink }
-				hl.NormalFloat = { fg = pf.cream, bg = pf.ink_dark }
-				hl.FloatBorder = { fg = pf.coral, bg = pf.ink_dark }
+				hl.NormalFloat = { fg = pf.cream, bg = pf.ink }
+				hl.FloatBorder = { fg = pf.coral, bg = pf.ink }
 				hl.CursorLine = { bg = pf.ink_light }
 				hl.LineNr = { fg = pf.muted }
 				hl.CursorLineNr = { fg = pf.acid, bold = true }
@@ -38,13 +38,13 @@ return {
 				hl.IncSearch = { fg = pf.ink, bg = pf.coral }
 				hl.CurSearch = { fg = pf.ink, bg = pf.coral }
 				hl.MatchParen = { fg = pf.acid, bold = true, underline = true }
-				hl.StatusLine = { fg = pf.cream, bg = pf.ink_dark }
-				hl.StatusLineNC = { fg = pf.muted, bg = pf.ink_dark }
-				hl.Pmenu = { fg = pf.cream, bg = pf.ink_dark }
+				hl.StatusLine = { fg = pf.cream, bg = pf.ink }
+				hl.StatusLineNC = { fg = pf.muted, bg = pf.ink }
+				hl.Pmenu = { fg = pf.cream, bg = pf.ink }
 				hl.PmenuSel = { fg = pf.ink, bg = pf.acid }
 				hl.WildMenu = { fg = pf.ink, bg = pf.acid }
 				hl.TabLineSel = { fg = pf.ink, bg = pf.coral, bold = true }
-				hl.WinSeparator = { fg = pf.ink_light }
+				hl.WinSeparator = { fg = pf.ink, bg = pf.ink }
 
 				-- Syntax: coral for structure, acid for names/values
 				hl.Keyword = { fg = pf.coral, italic = true }
@@ -80,7 +80,7 @@ return {
 				hl["@markup.heading"] = { fg = pf.coral, bold = true }
 				hl["@markup.link"] = { fg = pf.acid_dim, underline = true }
 				hl["@markup.link.url"] = { fg = pf.acid_dim, underline = true }
-				hl["@markup.raw"] = { fg = pf.cream_dim, bg = pf.ink_dark }
+				hl["@markup.raw"] = { fg = pf.cream_dim, bg = pf.ink_light }
 				hl["@markup.strong"] = { fg = pf.cream, bold = true }
 				hl["@markup.italic"] = { fg = pf.cream_dim, italic = true }
 				hl["@markup.list"] = { fg = pf.coral }
@@ -99,13 +99,13 @@ return {
 				hl.DiffText = { bg = "#4a3a28" }
 
 				-- Neo-tree and centered-prose padding
-				hl.NeoTreeNormal = { fg = pf.cream_dim, bg = pf.ink_dark }
-				hl.NeoTreeNormalNC = { fg = pf.muted, bg = pf.ink_dark }
+				hl.NeoTreeNormal = { fg = pf.cream_dim, bg = pf.ink }
+				hl.NeoTreeNormalNC = { fg = pf.muted, bg = pf.ink }
 				hl.NeoTreeDirectoryName = { fg = pf.acid_dim }
 				hl.NeoTreeDirectoryIcon = { fg = pf.coral }
 				hl.NeoTreeRootName = { fg = pf.coral, bold = true }
 				hl.NeoTreeCursorLine = { bg = pf.ink_light }
-				hl.NoNeckPainBackground = { bg = pf.ink_dark }
+				hl.NoNeckPainBackground = { bg = pf.ink }
 			end,
 		})
 	end,
