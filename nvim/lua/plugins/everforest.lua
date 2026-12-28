@@ -1,6 +1,6 @@
 -- Patrick Forge palette on an Everforest base: ink, cream, acid, coral.
 local pf = {
-	ink = "#18231f",
+	ink = "#1d2a24",
 	ink_dark = "#121a17",
 	ink_light = "#22302a",
 	cream = "#f4f0e8",
@@ -52,17 +52,17 @@ return {
 				hl.Conditional = { fg = pf.coral, italic = true }
 				hl.Repeat = { fg = pf.coral, italic = true }
 				hl.Operator = { fg = pf.coral_dim }
-				hl.Function = { fg = pf.acid }
-				hl["@function"] = { fg = pf.acid }
-				hl["@function.call"] = { fg = pf.acid }
-				hl["@method"] = { fg = pf.acid }
+				hl.Function = { fg = pf.acid_dim }
+				hl["@function"] = { fg = pf.acid_dim }
+				hl["@function.call"] = { fg = pf.acid_dim }
+				hl["@method"] = { fg = pf.acid_dim }
 				hl.Type = { fg = pf.coral }
 				hl["@type"] = { fg = pf.coral }
 				hl.Constant = { fg = pf.coral }
 				hl.Number = { fg = pf.coral }
 				hl.Boolean = { fg = pf.coral, bold = true }
-				hl.String = { fg = pf.acid_dim }
-				hl.Character = { fg = pf.acid_dim }
+				hl.String = { fg = "#a8c686" }
+				hl.Character = { fg = "#a8c686" }
 				hl.Comment = { fg = pf.muted, italic = true }
 				hl.Todo = { fg = pf.ink, bg = pf.acid, bold = true }
 				hl["@variable"] = { fg = pf.cream }
@@ -75,12 +75,12 @@ return {
 
 				-- Markdown / prose
 				hl["@markup.heading.1"] = { fg = pf.coral, bold = true }
-				hl["@markup.heading.2"] = { fg = pf.acid, bold = true }
+				hl["@markup.heading.2"] = { fg = pf.acid_dim, bold = true }
 				hl["@markup.heading.3"] = { fg = pf.coral, bold = true }
 				hl["@markup.heading"] = { fg = pf.coral, bold = true }
-				hl["@markup.link"] = { fg = pf.acid, underline = true }
+				hl["@markup.link"] = { fg = pf.acid_dim, underline = true }
 				hl["@markup.link.url"] = { fg = pf.acid_dim, underline = true }
-				hl["@markup.raw"] = { fg = pf.acid_dim, bg = pf.ink_dark }
+				hl["@markup.raw"] = { fg = pf.cream_dim, bg = pf.ink_dark }
 				hl["@markup.strong"] = { fg = pf.cream, bold = true }
 				hl["@markup.italic"] = { fg = pf.cream_dim, italic = true }
 				hl["@markup.list"] = { fg = pf.coral }

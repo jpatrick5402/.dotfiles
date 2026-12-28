@@ -7,12 +7,21 @@ return {
 			{ "<leader>z", ":NoNeckPain<CR>", desc = "Toggle centered text", silent = true },
 		},
 		opts = {
-			width = 100,
+			width = 110,
 			autocmds = {
 				enableOnVimEnter = false,
 				enableOnTabEnter = false,
 			},
-			integrations = {
+			buffers = {
+			wo = {
+				number = false,
+				relativenumber = false,
+				signcolumn = "no",
+				cursorline = false,
+				fillchars = "eob: ",
+			},
+		},
+		integrations = {
 				NeoTree = {
 					position = "left",
 					reopen = true,
