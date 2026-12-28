@@ -402,12 +402,17 @@ hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 
--- Swap workspaces between main (DP-2) and DP-1 by trading which monitor
--- each workspace is on. Windows are never moved, so the dwindle layout
--- tree and every window position/size ratio are retained exactly.
--- Tradeoff: workspace numbers travel with their windows.
+-- Flip workspace 1/2 monitor assignments between DP-2 and DP-1.
+-- swap_monitors trades the active workspaces without moving windows, so
+-- the dwindle layout tree and positions are retained; the workspace rules
+-- are then re-pointed so the assignment sticks (rules below set the
+-- boot-time default: 1 on DP-2, 2 on DP-1).
+local ws_flipped = false
 hl.bind(mainMod .. " + Tab", function()
+	ws_flipped = not ws_flipped
 	hl.dispatch(hl.dsp.workspace.swap_monitors({ monitor1 = "DP-2", monitor2 = "DP-1" }))
+	hl.workspace_rule({ workspace = "1", monitor = ws_flipped and "DP-1" or "DP-2", default = true, persistent = true })
+	hl.workspace_rule({ workspace = "2", monitor = ws_flipped and "DP-2" or "DP-1", default = true, persistent = true })
 	hl.dispatch(hl.dsp.focus({ monitor = "DP-2" }))
 end)
 
