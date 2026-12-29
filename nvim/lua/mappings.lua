@@ -2,6 +2,7 @@
 vim.keymap.set("n", "<F2>", "<cmd>wa<CR><cmd>qa<CR>", { desc = "Save all and quit" })
 
 -- Save current file
+vim.keymap.set("n", "<leader>q", "<cmd>qa<CR>", { desc = "[Q]uit all" })
 vim.keymap.set("n", "<leader>w", "<cmd>write<CR>", { desc = "[W]rite file" })
 
 -- Close current buffer without closing the window layout
