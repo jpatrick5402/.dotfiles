@@ -7,7 +7,6 @@ vim.opt.number = true
 vim.opt.relativenumber = true
 vim.opt.mouse = "a"
 vim.opt.showmode = false
-vim.wo.relativenumber = true
 
 if vim.g.neovide then
 	local function save()
@@ -115,4 +114,3 @@ require("lazy").setup({
 vim.cmd("colorscheme everforest")
 
 require("mappings")
-require("autocmds")
