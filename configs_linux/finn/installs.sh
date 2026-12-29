@@ -94,3 +94,4 @@ ln -sf ~/.dotfiles/configs_linux/finn/vicinae/settings.json ~/.config/vicinae/se
 ln -sf ~/.dotfiles/configs_linux/finn/vicinae/themes/patrick-forge.toml ~/.local/share/vicinae/themes/patrick-forge.toml
 systemctl --user enable vicinae.service
 ln -sf ~/.dotfiles/configs_linux/finn/Xresources ~/.Xresources
+mkdir -p ~/.icons/default ~/.config/environment.d && ln -sf ~/.dotfiles/configs_linux/finn/cursor/index.theme ~/.icons/default/index.theme && ln -sf ~/.dotfiles/configs_linux/finn/cursor/cursor.conf ~/.config/environment.d/cursor.conf
