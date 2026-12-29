@@ -29,3 +29,6 @@ for i = 1, 4 do
 		silent = true,
 	})
 end
+
+-- Ctrl+Backspace deletes the whole word (insert mode)
+vim.keymap.set("i", "<C-BS>", "<C-w>", { desc = "Delete word before cursor" })
