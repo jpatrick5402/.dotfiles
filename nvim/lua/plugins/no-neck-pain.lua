@@ -9,8 +9,8 @@ return {
 		opts = {
 			width = 110,
 			autocmds = {
-				enableOnVimEnter = false,
-				enableOnTabEnter = false,
+				enableOnVimEnter = true,
+				enableOnTabEnter = true,
 			},
 			buffers = {
 				colors = {
