@@ -496,11 +496,12 @@ hl.window_rule({
 	float = true,
 })
 
--- Force all Steam games to open on your main monitor and workspace
+-- Force all Steam games onto the main monitor (DP-2), on whichever
+-- workspace Win+Tab currently has assigned to it. Pinning a workspace
+-- number breaks after a flip, when DP-2 may hold workspace 2.
 hl.window_rule({
 	match = { class = "steam_app_.*" },
-	monitor = "DP-2", -- Replace with your output from 'hyprctl monitors'
-	workspace = "1",
+	monitor = "DP-2",
 })
 
 hl.workspace_rule({
