@@ -70,7 +70,7 @@ local editor = "neovide"
 
 hl.on("hyprland.start", function()
 	hl.exec_cmd("waybar")
-	hl.exec_cmd("hyprctl setcursor Bibata-Modern-Classic 24") -- XCursor theme; hyprcursor has no Bibata manifest
+	hl.exec_cmd("hyprctl setcursor capitaine-cursors 24") -- XCursor theme; hyprcursor has no Bibata manifest
 	hl.exec_cmd("xrandr --output DP-2 --primary") -- games otherwise detect portrait HDMI-A-1
 	hl.exec_cmd("hyprpaper")
 	hl.exec_cmd("hypridle")
@@ -95,7 +95,7 @@ end)
 
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Environment-variables/
 
-hl.env("XCURSOR_THEME", "Bibata-Modern-Classic")
+hl.env("XCURSOR_THEME", "capitaine-cursors")
 hl.env("XCURSOR_SIZE", "24")
 hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 hl.env("GTK_THEME", "Adwaita:dark")
