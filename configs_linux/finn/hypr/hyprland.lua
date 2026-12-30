@@ -324,6 +324,7 @@ local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 -- Example binds, see https://wiki.hypr.land/Configuring/Basics/Binds/ for more
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(terminal))
 local closeWindowBind = hl.bind(mainMod .. " + Z", hl.dsp.window.close())
+hl.bind(mainMod .. " + SHIFT + Z", hl.dsp.window.kill()) -- force-kill, no save prompt
 -- Keychron K10 mic/Siri button sends SUPER+C (Cortana shortcut); use it as mic mute
 hl.bind(mainMod .. " + C", hl.dsp.exec_cmd("pactl set-source-mute @DEFAULT_SOURCE@ toggle"), { locked = true })
 -- closeWindowBind:set_enabled(false)
