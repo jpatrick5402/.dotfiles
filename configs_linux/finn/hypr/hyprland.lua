@@ -399,6 +399,7 @@ hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("vicinae cmd launch clipboard:history
 -- Screenshots
 hl.bind("PRINT", hl.dsp.exec_cmd("~/.dotfiles/configs_linux/finn/hypr/screenshot.sh"))
 hl.bind("CTRL + PRINT", hl.dsp.exec_cmd("~/.dotfiles/configs_linux/finn/hypr/screenshot.sh edit"))
+hl.bind("SHIFT + PRINT", hl.dsp.exec_cmd("~/.dotfiles/configs_linux/finn/hypr/screenrecord.sh")) -- toggle region recording
 -- General
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
