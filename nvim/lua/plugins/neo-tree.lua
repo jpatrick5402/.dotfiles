@@ -18,7 +18,7 @@ return {
 				},
 				bind_to_cwd = true,
 			},
-			window = {},
+			window = { width = 32 },
 			close_if_last_window = true,
 		},
 	},
