@@ -1,8 +1,8 @@
 [Desktop Entry]
 Type=Application
 Name=Ember
-Comment=Open Ember AI harness
-Exec=xdg-open https://jake.tail90b729.ts.net:8787
+Comment=Open Ember terminal UI
+Exec=kitty --title Ember --directory /home/jpatrick5402/projects/ember pnpm tui
 Icon=ember
 Terminal=false
 Categories=Utility;Network;
