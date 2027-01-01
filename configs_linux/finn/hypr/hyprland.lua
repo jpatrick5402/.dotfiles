@@ -76,7 +76,6 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("hypridle")
 	hl.exec_cmd("sleep 2 && hyprlock") -- boot into locked session for autologin + Moonlight
 	hl.exec_cmd("systemctl --user start app-dev.lizardbyte.app.Sunshine.service") -- plain session never activates graphical-session.target
-	hl.exec_cmd("~/.dotfiles/configs_linux/finn/hypr/lock-dpms.sh") -- monitors off 10s after lock
 	hl.exec_cmd("discord --start-minimized")
 	hl.exec_cmd("udiskie") -- automount USB drives
 	hl.exec_cmd("wl-clip-persist --clipboard regular")
